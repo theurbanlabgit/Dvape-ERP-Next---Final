@@ -1,0 +1,13 @@
+[project]
+name = "dvape_wholesale_sync"
+version = "0.0.4"
+description = "DVape Wholesale Sync"
+authors = [{ name = "DVape", email = "dev@dvape.com" }]
+dependencies = ["requests"]
+
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<16.0.0"
